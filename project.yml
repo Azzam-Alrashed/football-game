@@ -1,0 +1,28 @@
+name: DrawTheAttack
+options:
+  bundleIdPrefix: com.azzamalrashed
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: 6QYT6GJB4Z
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  DrawTheAttack:
+    type: application
+    platform: iOS
+    sources: [DrawTheAttack]
+    info:
+      path: DrawTheAttack/Info.plist
+      properties:
+        CFBundleDisplayName: "ارسم الهجمة"
+        UILaunchScreen: {}
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.azzamalrashed.DrawTheAttack
+        TARGETED_DEVICE_FAMILY: "1"

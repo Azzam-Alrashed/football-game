@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		320568D6C3FA1A490F31D02B /* PitchScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42E879C66BAAE34BF5D118F /* PitchScene.swift */; };
+		398B9B5586DAC56D13C827AF /* AttackPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6505CD22625C07EDAAC85995 /* AttackPlan.swift */; };
+		72F64235B95516BD64F248D3 /* Scenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0C2743AC199A569B7D80B6 /* Scenario.swift */; };
+		AFF1D146DDD786F027D0B184 /* PitchScene+Play.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30D4991B5E2D320F6D17ED2 /* PitchScene+Play.swift */; };
+		C099CA1A6AE17172E499C255 /* PitchScene+Drawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6038095AC0E6663D15CB129 /* PitchScene+Drawing.swift */; };
+		D4F713F0951DE915E398971A /* DrawTheAttackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54AC2FFE9E6AD33DA1C16D57 /* DrawTheAttackApp.swift */; };
+		E1E5ACCFD34E625F30BBB3EB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0B5FF3FD1FDBD7F54CE18F /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2A0C2743AC199A569B7D80B6 /* Scenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scenario.swift; sourceTree = "<group>"; };
+		54AC2FFE9E6AD33DA1C16D57 /* DrawTheAttackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawTheAttackApp.swift; sourceTree = "<group>"; };
+		6505CD22625C07EDAAC85995 /* AttackPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttackPlan.swift; sourceTree = "<group>"; };
+		680772772302DCDCB530FC53 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		740100BDE65C9FFABFC94BA6 /* DrawTheAttack.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DrawTheAttack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C30D4991B5E2D320F6D17ED2 /* PitchScene+Play.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PitchScene+Play.swift"; sourceTree = "<group>"; };
+		C42E879C66BAAE34BF5D118F /* PitchScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchScene.swift; sourceTree = "<group>"; };
+		DD0B5FF3FD1FDBD7F54CE18F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F6038095AC0E6663D15CB129 /* PitchScene+Drawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PitchScene+Drawing.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5B44E57CA573103AADA34B54 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				740100BDE65C9FFABFC94BA6 /* DrawTheAttack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		90E784278232D314937CDDA2 = {
+			isa = PBXGroup;
+			children = (
+				B08CE52BF8C1C8E8FF6B5B58 /* DrawTheAttack */,
+				5B44E57CA573103AADA34B54 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B08CE52BF8C1C8E8FF6B5B58 /* DrawTheAttack */ = {
+			isa = PBXGroup;
+			children = (
+				6505CD22625C07EDAAC85995 /* AttackPlan.swift */,
+				DD0B5FF3FD1FDBD7F54CE18F /* ContentView.swift */,
+				54AC2FFE9E6AD33DA1C16D57 /* DrawTheAttackApp.swift */,
+				680772772302DCDCB530FC53 /* Info.plist */,
+				C42E879C66BAAE34BF5D118F /* PitchScene.swift */,
+				F6038095AC0E6663D15CB129 /* PitchScene+Drawing.swift */,
+				C30D4991B5E2D320F6D17ED2 /* PitchScene+Play.swift */,
+				2A0C2743AC199A569B7D80B6 /* Scenario.swift */,
+			);
+			path = DrawTheAttack;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DF533B25850DE4C18C55AE13 /* DrawTheAttack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3343EA259DE44CC241AD6B68 /* Build configuration list for PBXNativeTarget "DrawTheAttack" */;
+			buildPhases = (
+				49AEFEF472C215DC94095916 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DrawTheAttack;
+			packageProductDependencies = (
+			);
+			productName = DrawTheAttack;
+			productReference = 740100BDE65C9FFABFC94BA6 /* DrawTheAttack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BD1C634DEB01C787312301B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					DF533B25850DE4C18C55AE13 = {
+						DevelopmentTeam = 6QYT6GJB4Z;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2AEFE723BB95E5A87E4B3761 /* Build configuration list for PBXProject "DrawTheAttack" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 90E784278232D314937CDDA2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5B44E57CA573103AADA34B54 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DF533B25850DE4C18C55AE13 /* DrawTheAttack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		49AEFEF472C215DC94095916 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				398B9B5586DAC56D13C827AF /* AttackPlan.swift in Sources */,
+				E1E5ACCFD34E625F30BBB3EB /* ContentView.swift in Sources */,
+				D4F713F0951DE915E398971A /* DrawTheAttackApp.swift in Sources */,
+				C099CA1A6AE17172E499C255 /* PitchScene+Drawing.swift in Sources */,
+				AFF1D146DDD786F027D0B184 /* PitchScene+Play.swift in Sources */,
+				320568D6C3FA1A490F31D02B /* PitchScene.swift in Sources */,
+				72F64235B95516BD64F248D3 /* Scenario.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5FB03ED2F6513B2D4D81FE07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6QYT6GJB4Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		D7848637664A0BD2149AAE27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DrawTheAttack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.azzamalrashed.DrawTheAttack;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D81BF7217C3CE309D0E7B9F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6QYT6GJB4Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F39BFE65A89EF1C79DF772BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DrawTheAttack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.azzamalrashed.DrawTheAttack;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2AEFE723BB95E5A87E4B3761 /* Build configuration list for PBXProject "DrawTheAttack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D81BF7217C3CE309D0E7B9F7 /* Debug */,
+				5FB03ED2F6513B2D4D81FE07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3343EA259DE44CC241AD6B68 /* Build configuration list for PBXNativeTarget "DrawTheAttack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F39BFE65A89EF1C79DF772BB /* Debug */,
+				D7848637664A0BD2149AAE27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9BD1C634DEB01C787312301B /* Project object */;
+}
